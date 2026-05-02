@@ -15,7 +15,6 @@ env/
 
 # Outputs (regenerate locally)
 outputs/
-*.png
 logs/
 
 # Jupyter
